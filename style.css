@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 40px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    background: white;
+    width: 420px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transition: 0.2s ease-in-out;
+}
+
+.container:hover {
+    box-shadow: 0 12px 35px rgba(0,0,0,0.20);
+}
+
+h1 {
+    text-align: center;
+    color: #111111;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+h2 {
+    color: #0a0a0a;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.input-box {
+    background: #f8fbff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: inset 0 0 8px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input-box input {
+    padding: 12px;
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#addBtn {
+    padding: 12px;
+    background: #0de134;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+#addBtn:hover {
+    background: #0284ff;
+}
+
+#foodList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#foodList li {
+    background: #ffffff;
+    border: 1px solid #e3e7ee;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.07);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total-box {
+    background: #dff4ff;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 15px;
+    text-align: center;
+    font-size: 19px;
+    font-weight: bold;
+    border: 1px solid #b6e5ff;
+}
+
+.reset {
+    width: 100%;
+    margin-top: 20px;
+    background: #09d238;
+    padding: 14px;
+    border: none;
+     border-radius: 10px;
+    color: white;
+    font-size: 17px;
+}
+
+.reset:hover {
+    background: #e60000;
+}

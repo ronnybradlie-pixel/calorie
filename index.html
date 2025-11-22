@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorie Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Calorie Counter</h1>
+
+        <div class="input-box">
+            <input id="foodName" type="text" placeholder="Food name">
+            <input id="foodCalories" type="number" placeholder="Calories">
+            <button id="addBtn">Add Food</button>
+        </div>
+
+        <h2>Today's Food Items</h2>
+        <ul id="foodList"></ul>
+
+        <div class="total-box">
+            <h3>Total Calories: <span id="totalCalories">0</span></h3>
+        </div>
+
+        <button id="resetBtn" class="reset">Reset Day</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
